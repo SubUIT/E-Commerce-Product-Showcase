@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services - E-Commerce Showcase</title>
+  <link rel="stylesheet" href="services.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">E-Commerce Product Showcase</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="services.html">Services</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Services Section -->
+  <section class="services-section">
+    <h1>Our Services</h1>
+    <p>We provide top-notch services to make your shopping experience amazing.</p>
+    <div class="services-container">
+      <div class="service-card">
+        <i class="fas fa-truck"></i>
+        <h3>Free Delivery</h3>
+        <p>Free Delivery available all the places in our country</p>
+      </div>
+      <div class="service-card">
+        <i class="fas fa-shield-alt"></i>
+        <h3>Secure Payment</h3>
+        <p>100% secure transaction with trusted payment gateway.</p>
+      </div>
+      <div class="service-card">
+        <i class="fas fa-headset"></i>
+        <h3>24/7 Support</h3>
+        <p>Our support team is ready to give 24 hour support.</p>
+      </div>
+      <div class="service-card">
+        <i class="fas fa-sync-alt"></i>
+        <h3>Easy Return</h3>
+        <p>If Product is bad then easy return & refund system.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Milestones Section -->
+  <section class="milestones">
+    <div class="milestone">
+      <h2>2M+</h2>
+      <p>Happy Customers</p>
+    </div>
+    <div class="milestone">
+      <h2>1.2M</h2>
+      <p>Products Featured</p>
+    </div>
+    <div class="milestone">
+      <h2>85%</h2>
+      <p>Satisfaction Rate</p>
+    </div>
+    <div class="milestone">
+      <h2>500K+</h2>
+      <p>Products Sold</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 E-Commerce Product Showcase</p>
+  </footer>
+
+  <!-- JS for scroll animation -->
+  <script>
+    const serviceCards = document.querySelectorAll('.service-card');
+    const milestones = document.querySelectorAll('.milestone');
+
+    window.addEventListener('scroll', () => {
+      serviceCards.forEach(card => {
+        const rect = card.getBoundingClientRect();
+        if(rect.top < window.innerHeight - 100) card.classList.add('visible');
+      });
+      milestones.forEach(item => {
+        const rect = item.getBoundingClientRect();
+        if(rect.top < window.innerHeight - 100) item.classList.add('visible');
+      });
+    });
+  </script>
+</body>
+</html>

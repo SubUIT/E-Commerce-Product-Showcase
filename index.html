@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-Commerce Product Showcase</title>
+  <link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">E-Commerce Product Showcase</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="services.html">Services</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <a href="shop.html" class="hero-link">
+      <div class="hero-content">
+        <h1>Welcome to Our Store</h1>
+        <p>Discover exclusive products curated for you.</p>
+        <div class="btn">Shop Now</div>
+      </div>
+    </a>
+  </section>
+
+  <!-- Mini Product Gallery -->
+  <section class="mini-gallery">
+    <div class="gallery-track">
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=600&q=80" alt="Shoes">
+        <div class="caption">Shoes</div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=600&q=80" alt="Watch">
+        <div class="caption">Watch</div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=600&q=80" alt="Camera">
+        <div class="caption">Camera</div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&fit=crop&w=600&q=80" alt="Fashion">
+        <div class="caption">Fashion</div>
+      </div>
+      <!-- Duplicate for infinite scroll -->
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=600&q=80" alt="Shoes">
+        <div class="caption">Shoes</div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=600&q=80" alt="Watch">
+        <div class="caption">Watch</div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=600&q=80" alt="Camera">
+        <div class="caption">Camera</div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&fit=crop&w=600&q=80" alt="Fashion">
+        <div class="caption">Fashion</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 E-Commerce Product Showcase</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    /* Hero auto background change */
+    const hero = document.querySelector('.hero');
+    const images = [
+      "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&fit=crop&w=1600&q=80"
+    ];
+    let current = 0;
+
+    function changeBackground() {
+      hero.style.backgroundImage = `url('${images[current]}')`;
+      hero.style.transition = "background-image 1s ease-in-out";
+      current = (current + 1) % images.length;
+    }
+    changeBackground();
+    setInterval(changeBackground, 4000);
+  </script>
+
+</body>
+</html>
